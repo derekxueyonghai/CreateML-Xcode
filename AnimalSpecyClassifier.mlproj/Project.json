@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-01-09T03:34:46Z",
+        "event" : "projectCreated",
+        "id" : "CEA5355B-679B-445A-8EB7-5961F9028BEC",
+        "subtitle" : "AnimalSpecyClassifier",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "xuederek ",
+  "createdDate" : "2026-01-09T03:34:46Z",
+  "description" : "Animal specy classifier base on Kaggle zoo animal dataset",
+  "id" : "372B6E73-08E0-4D79-A27B-0BF626267750",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-01-09T03:34:46Z",
+  "projectName" : "AnimalSpecyClassifier",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "generalClassifier",
+  "title" : "Tabular Classification",
+  "version" : "1.1"
+}

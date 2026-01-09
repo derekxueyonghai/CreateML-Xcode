@@ -1,0 +1,41 @@
+{
+  "activityEntities" : [
+    "dataSourceTrainingStarted",
+    [
+      {
+        "createdDate" : "2026-01-09T03:35:58Z",
+        "event" : "dataSourceTrainingStarted",
+        "id" : "CD86D6D3-3058-42CE-86D4-D9456B27B9D1",
+        "subtitle" : "AnimalSpecyClassifier 1",
+        "title" : "Used By"
+      }
+    ],
+    "dataSourceMetrics",
+    [
+      {
+        "createdDate" : "2026-01-09T03:35:58Z",
+        "event" : "dataSourceMetrics",
+        "id" : "6B0F98DA-EE4A-4053-9A3E-CC1FE2CE564C",
+        "subtitle" : "7 Classes, 101 Items",
+        "title" : "Data Summary"
+      }
+    ]
+  ],
+  "createdDate" : "2026-01-09T03:34:57Z",
+  "dataPathRelativeToProjectURL" : "../archive/zoo.csv/",
+  "dataResult" : {
+    "createdDate" : "2026-01-09T03:34:57Z",
+    "dataSourceID" : "66785172-AE8D-49B3-A348-814551C22DDB",
+    "dataURL" : "file:///Users/xuederek/Downloads/archive/zoo.csv"
+  },
+  "dataURL" : "file:///Users/xuederek/Downloads/archive/zoo.csv",
+  "experimentIDs" : [
+    "7BB5B8A2-7738-4795-B3EC-C7E8CF1D1A14"
+  ],
+  "id" : "66785172-AE8D-49B3-A348-814551C22DDB",
+  "modifiedDate" : "2026-01-09T03:35:58Z",
+  "pathType" : 0,
+  "preferredFilename" : "zoo.csv",
+  "title" : "zoo.csv",
+  "version" : "1.0"
+}
